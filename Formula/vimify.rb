@@ -1,25 +1,25 @@
 class Vimify < Formula
   desc "One vim-style keymap and theme for your CLI and TUI tools"
   homepage "https://github.com/ike-forge/vimify"
-  version "0.5.0"
+  version "0.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ike-forge/vimify/releases/download/v0.5.0/vimify-aarch64-apple-darwin.tar.xz"
-      sha256 "d6d155c1e3f5fe1d4b4504f176538458ef0cc035a73c57c6b0af96e4b8a4c84e"
+      url "https://github.com/ike-forge/vimify/releases/download/v0.6.0/vimify-aarch64-apple-darwin.tar.xz"
+      sha256 "4f49d983696f37e18f9d6d9aa76188cd535dd04f25059a1b57695d796835d8d0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ike-forge/vimify/releases/download/v0.5.0/vimify-x86_64-apple-darwin.tar.xz"
-      sha256 "372fac20bbad40ed92c360d6cfe415eddba89cfa37cd6a7915c5fbbd6b8a8ad5"
+      url "https://github.com/ike-forge/vimify/releases/download/v0.6.0/vimify-x86_64-apple-darwin.tar.xz"
+      sha256 "3e23026e59d65cc93207d9682d0dd1d41f02a2cc72fcf371b21438f1d50f77a8"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ike-forge/vimify/releases/download/v0.5.0/vimify-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e70b0626753b99a3ac52442b3bea0e0c137f366dc2962654bb0ddd3316b2eadf"
+      url "https://github.com/ike-forge/vimify/releases/download/v0.6.0/vimify-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "9ae298f5d183e1d159beee5cde31cbd7f80304a608e5641077a28b08f91fc73f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ike-forge/vimify/releases/download/v0.5.0/vimify-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "ff25f69662b766fa856432f67f9e35412cd0dd1b52acc943aa2270bd8ee22206"
+      url "https://github.com/ike-forge/vimify/releases/download/v0.6.0/vimify-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "1d0aaf6800d210b0bc47f2fc6fbeecf0735d412347669e81791c2230d8697625"
     end
   end
 
