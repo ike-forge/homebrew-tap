@@ -1,25 +1,25 @@
 class Wingmux < Formula
   desc "Tmux-native control centre for supervising coding agents across repositories and worktrees"
   homepage "https://github.com/ike-forge/wingmux"
-  version "0.4.0"
+  version "0.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ike-forge/wingmux/releases/download/v0.4.0/wingmux-aarch64-apple-darwin.tar.xz"
-      sha256 "2725bb92a0953bb18c946446d74e3c0a920adb306fd523a086ac0ad978228fca"
+      url "https://github.com/ike-forge/wingmux/releases/download/v0.5.0/wingmux-aarch64-apple-darwin.tar.xz"
+      sha256 "7489353edc629d6a9b47616d277008d6d38656c5aa8d4458c72c2433117fb709"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ike-forge/wingmux/releases/download/v0.4.0/wingmux-x86_64-apple-darwin.tar.xz"
-      sha256 "3bbe9a7b6291bdbdc3b455acf8b8e02c435ede838c66b9f56ee60181df953406"
+      url "https://github.com/ike-forge/wingmux/releases/download/v0.5.0/wingmux-x86_64-apple-darwin.tar.xz"
+      sha256 "a4caf04ce87482bad380f6efb633c77c3b11196d0b45fa9927fc406563f29539"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ike-forge/wingmux/releases/download/v0.4.0/wingmux-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "da19d0c6f853df1c5957f5fd796c5d49a4f722be11231bbd77965f699eb9dbff"
+      url "https://github.com/ike-forge/wingmux/releases/download/v0.5.0/wingmux-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "4c13b3abe8fa23f72020cf5971903a81eea026c73af5612fc64dcfd045208be9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ike-forge/wingmux/releases/download/v0.4.0/wingmux-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0a7e61f8e16658dd493d680300ce70ed3c6de14a0bf3a000f18a02b2ea832b61"
+      url "https://github.com/ike-forge/wingmux/releases/download/v0.5.0/wingmux-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "dc70877b053508129538f3eff1878393a734cc5330d38c423de235f510736231"
     end
   end
   license "0BSD"
