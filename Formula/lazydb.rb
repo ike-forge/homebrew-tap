@@ -1,25 +1,25 @@
 class Lazydb < Formula
   desc "A terminal UI for PostgreSQL and Cassandra"
   homepage "https://github.com/ike-forge/lazydb"
-  version "0.4.0"
+  version "0.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ike-forge/lazydb/releases/download/v0.4.0/ld-app-aarch64-apple-darwin.tar.xz"
-      sha256 "7ef6479ab737e33023c48549f7d52f4e481164e63b2a3744b4c8f5ff7d07de7a"
+      url "https://github.com/ike-forge/lazydb/releases/download/v0.5.0/ld-app-aarch64-apple-darwin.tar.xz"
+      sha256 "464c7e77660668933bd54472df1e17df5a85d258b21e80112a02572b64079e67"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ike-forge/lazydb/releases/download/v0.4.0/ld-app-x86_64-apple-darwin.tar.xz"
-      sha256 "7f4864a7a3813b309c671778d09fb120a6c052e7778aff32c218f1c8d6001239"
+      url "https://github.com/ike-forge/lazydb/releases/download/v0.5.0/ld-app-x86_64-apple-darwin.tar.xz"
+      sha256 "4aa26c7cc890392d21bdddcced0fca578fa24a52c3354ab5e54ee629cc985d28"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ike-forge/lazydb/releases/download/v0.4.0/ld-app-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "28e7f3dcc3c3888a77503ec206ec405c72cc653189aeae2bca052139a72cfc79"
+      url "https://github.com/ike-forge/lazydb/releases/download/v0.5.0/ld-app-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "6f38989653923cd1763248f01dd480f7968760d6149510fbd99bd51f8650f113"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ike-forge/lazydb/releases/download/v0.4.0/ld-app-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "f9f5601dbb595bc90113b536443bb3603c62d53ed24001cc2ef98419cb61f197"
+      url "https://github.com/ike-forge/lazydb/releases/download/v0.5.0/ld-app-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "56caaa097753021124b8170ad6c0e552a2fcee0171a4eccaad697c7ed4c00916"
     end
   end
   license "0BSD"
