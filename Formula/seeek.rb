@@ -1,25 +1,25 @@
 class Seeek < Formula
   desc "A yazi-like terminal explorer for S3"
   homepage "https://github.com/ike-forge/seeek"
-  version "0.1.1"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ike-forge/seeek/releases/download/v0.1.1/seeek-aarch64-apple-darwin.tar.xz"
-      sha256 "70eaa0710752c22edfcc3d3bff38152f8a71519edc3ebe9df704816643a25be2"
+      url "https://github.com/ike-forge/seeek/releases/download/v0.2.0/seeek-aarch64-apple-darwin.tar.xz"
+      sha256 "9b1a5da9216794e18aa25bb0e0552db3b5c089a2e53cd9b4dcab447f35025ecb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ike-forge/seeek/releases/download/v0.1.1/seeek-x86_64-apple-darwin.tar.xz"
-      sha256 "f99f104238e0a0ad37678f530ba899f1a8dff5484cc74f8da8653194a5940dc1"
+      url "https://github.com/ike-forge/seeek/releases/download/v0.2.0/seeek-x86_64-apple-darwin.tar.xz"
+      sha256 "080fbcfed27c94c39e978d76418fe52d5c7542e3fee93e9ba39028a295b7de7b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ike-forge/seeek/releases/download/v0.1.1/seeek-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "8884ca886efc41db3ce0395ea1c5b96f15619e0420c5de3945929fa18ece1da2"
+      url "https://github.com/ike-forge/seeek/releases/download/v0.2.0/seeek-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "38d03f1ab79bcf101e3074ac2b9bb6da1b59f5d43cbc9916657eaf28fbffaf78"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ike-forge/seeek/releases/download/v0.1.1/seeek-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "65220a58a5e403a90bddc3eebccbe57ff71072f2045e50e1810ea03a7cda6f4e"
+      url "https://github.com/ike-forge/seeek/releases/download/v0.2.0/seeek-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b40d0da4c1510f232255237b024acef84127c5582bfe1a74b5b7ae888accdb6d"
     end
   end
   license "0BSD"
